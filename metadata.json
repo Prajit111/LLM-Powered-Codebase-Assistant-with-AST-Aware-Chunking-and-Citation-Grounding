@@ -1,0 +1,6 @@
+{
+  "name": "Groundwork",
+  "description": "AST-aware codebase assistant with file-and-line citation grounding, context budget management, agent trace observability, and precision/recall evaluation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
